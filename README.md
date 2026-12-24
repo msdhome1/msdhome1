@@ -2,12 +2,12 @@
 
 > "The world is full of magic things, patiently waiting for our senses to grow sharper." — W.B. Yeats
 
-I am a builder, multi-time founder, and CEO with over 20 years of experience scaling AI, consumer tech, and SaaS platforms. I believe the best technical leaders never stop coding. While my public GitHub might look quiet, my private contribution graph reflects an intense, hands-on building phase.
+I am a builder, multi-time founder, and CEO with over 20 years of experience scaling AI, consumer tech, and SaaS platforms. I believe the best leaders never stop building. While my public GitHub might look quiet, my private contribution graph reflects an intense, hands-on building phase.
 
 ## 🏗️ What I'm Building Now (Developer Mode)
-I am currently in an aggressive 0-to-1 building phase with **Mediafier**, leading the technical architecture and development for an "agentic media factory." 
+I am currently in an aggressive 0-to-1 building phase with **Mediafier** an "agentic media factory." 
 
-I am a strong advocate for high-velocity, AI-assisted engineering. Over a recent 7.5-month stealth sprint, my co-developer and I pushed over 7,000 commits by deeply integrating AI pair programming (Anthropic's Claude Code and OpenAI's Codex) into our daily workflow. 
+I am a strong advocate for high-velocity, AI-first engineering. Over a recent 12-month stealth period, my co-developer and I pushed over 15,000+ commits by deeply integrating AI SDLC and coding harness (Opus and Astra) into our daily development. Vercel said we were in the top 0.01% of developers in 2026 in terms of velocity and deployment.
 
 **My Current Tech Stack & Focus Areas:**
 * **Languages & Frameworks:** TypeScript, Vercel
